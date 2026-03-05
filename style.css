@@ -1,0 +1,145 @@
+body{
+    height: auto;
+    width: 99%;
+}
+.main{
+      height: auto;
+    width: 99%;
+    display: flex;
+}
+.left{
+    width: 50%;
+    height: 100%;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+}
+.logo{
+    justify-content: center;
+}
+.logo img{
+width: 35%;
+}
+.heading h1{
+    font-size: 30px;
+}
+.heading p{
+    font-size: 25px;
+}
+.store{
+    display: flex;
+       justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 20px;
+}
+.play{
+    width: 25%;
+
+}
+.app{
+    width: 25%;
+}
+.right{
+    width: 50%;
+    height: 100%;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+}
+.right img{
+    width: 70%;
+}
+.seconddmain{
+height: auto;
+    width: 99%;
+    display: flex;
+}
+.secondleft{
+     width: 50%;
+    height: 100%;
+      justify-content: center;
+      align-items: enter;
+      text-align: center;
+}
+.secondleft img{
+     width: 50%;
+  
+    
+}
+.secondright{
+    width: 50%;
+     justify-content: center;
+      align-items: center;
+      text-align: center;
+      margin top: 60px;;
+   
+}
+.heading2 h1{
+    margin-right:15% ;
+
+
+}
+.secondright img{
+width:50% ;
+}
+
+
+.main2{
+    height: auto;
+    width: 99%;
+    display: flex;
+}
+
+
+
+
+.left2{
+     width: 50%;
+    height: 70%;
+      justify-content: center;
+      align-items: enter;
+      text-align: center;
+
+}
+.left2{
+    width:50%
+      
+
+}
+.left2 img{
+    width: 50%;
+}
+.right3{
+       width:50%
+       
+}
+.heading2 img{
+    width: 60%;
+}
+.heading2 h1{
+    margin-left: 50px;
+}
+.heading2 p{
+    margin-left: 50px;
+}
+.mainlast{
+     justify-content: center;
+      align-items: enter;
+      text-align: center;
+}
+.app1{
+    width: 17%;
+    margin-left: -5px;
+}
+.play1{
+    width: 17%;
+    margin-left: 5px;
+}
+.mainlast p{
+    font-size: 20px;
+
+}
+.mainlast span{
+color:rgb(27, 27, 215);
+}
